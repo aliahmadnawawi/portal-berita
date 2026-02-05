@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" fill="none">
+  <rect width="1200" height="675" fill="#E8F7F5"/>
+  <rect x="40" y="40" width="1120" height="595" rx="20" fill="url(#g)"/>
+  <rect x="92" y="130" width="560" height="28" rx="6" fill="#C7ECE8"/>
+  <rect x="92" y="176" width="760" height="20" rx="6" fill="#D8F2EF"/>
+  <rect x="92" y="210" width="700" height="20" rx="6" fill="#D8F2EF"/>
+  <circle cx="120" cy="565" r="24" fill="#B6E7E1"/>
+  <rect x="158" y="552" width="220" height="16" rx="6" fill="#C7ECE8"/>
+  <rect x="400" y="552" width="120" height="16" rx="6" fill="#C7ECE8"/>
+  <rect x="994" y="114" width="120" height="36" rx="18" fill="#00B8AE"/>
+  <text x="1054" y="137" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#FFFFFF">SEBELAS</text>
+  <defs>
+    <linearGradient id="g" x1="40" y1="40" x2="1160" y2="635" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#EEF9F8"/>
+    </linearGradient>
+  </defs>
+</svg>
+
